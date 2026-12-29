@@ -1,63 +1,169 @@
-/* All Common Css Stat Here */
+/*All common CSS starts here*/
 *{
-    margin: 0;
-    padding: 0;
+  margin: 0;
+  padding: 0;
 }
-ul,li{
-    list-style-type: none;
+ol,ul{
+  list-style: none;
 }
 a{
-    text-decoration: none;
+  text-decoration: none;
 }
-.container{
-
-width: 1320px;
-margin: 0 auto ;
+#container{
+  width: 1140px;
+  margin: 0 auto;
 }
-/* All Common Css Ends Here */
+/*All common CSS ends here*/
 
-/* Hader part steart hare */
-#headerpart{
-    
-    padding: 48px 0;
-    background-color: #222831;
-    border-bottom: 1px solid rgba(238, 238, 238, 0.1)
-    ;;
+/*Header Part Starts here*/
+#headerPart{
+  background-color: #222831;
+  padding: 48px 0;
+  border-bottom: 1px solid #EEEEEE;
 }
 
-.headerContent{
-display: flex;
-justify-content: space-between;
+#menus ul{
+  display: flex;
+  gap: 48px;
+
 }
-.manus ul{
-    display: flex;
-    gap: 48px;
+
+#headContainer{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
 }
-.manus ul li a{
-     font-family: "Poppins", sans-serif;
-     font-weight: 400;
-     font-size: 18px;
-     color: #EEEEEE;
+
+#menus ul li a{
+  font-family:"Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  color: #EEEEEE;
 }
-/* Hader part Ends hare */
+/*Header Part Ends here*/
 
 
-
-#bannerpart{
+#bannerPart{
     background-color: #222831;
     padding-top: 163px;
     padding-bottom: 73px;
 }
-.bannerLeft h1{
-     font-family: "Poppins", sans-serif;
-     font-weight: 700;
-     font-size: 96px;
-     line-height: 96px;
-     color: #FFFFFF;
-     width: 586px;
+#bannerLeft h1{
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 96px;
+    line-height: 96px;
+    color: #FFFFFF;
+    width: 586px;
 }
-.bannerLeft h1 span{
+#bannerLeft h1 span{
+    color: #00ADB5;
 
- color: #00ADB5;
+}
 
+#bnr{
+  display: flex;
+  gap: 24px;
+}
+#bnr button{
+   padding: 10px 32px;
+   margin-top: 50px;
+   border: none;
+   border-radius: 24px;
+   background: #00ADB5;
+   font-family:"Poppins", sans-serif;
+   font-size: 18px;
+   font-weight: bold;
+   color:#EEEEEE;
+   text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5);
+   cursor: pointer;
+}
+
+#bnr button:hover{
+  background-color: #393E46;
+  opacity: 75%;
+  transition: linear all .3s;
+}
+
+#bannerContent{
+  display: flex;
+  gap: 48px;
+}
+
+#bannerLeft{
+  margin-top: 39px;
+  margin-left: 90px;
+  position: relative;
+
+}
+
+#bnrleft{
+  position: relative;
+  bottom: 245px;
+  right: 100px;
+}
+
+#aboutPart{
+  background-color: #222831;
+  padding: 48px 0;
+  border-bottom: 1px solid #EEEEEE;
+}
+
+#aboutLeft h2{
+   font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 64px;
+    line-height: 96px;
+    color: #FFFFFF;
+    width: 586px;
+}
+
+#aboutLeft h2 span{
+  color: #00ADB5;
+}
+
+#aboutLeft p{
+ font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color: #EEEEEE;
+    opacity: 75%;
+    width: 389px;
+    margin-top: 5px;
+
+}
+
+#aboutLeft p span {
+  color: #ffffff; /* Full 100% bright white */
+  font-weight: 600;
+}
+
+#aboutContainer{
+  display: flex;
+  flex-direction: row;
+  position: relative;
+}
+
+#aboutLeft{
+  margin-top: 96px;
+  position: relative;
+}
+
+#one{
+  position: absolute;
+  top:-10px;
+  left: 360px;
+}
+
+#two{
+  position: absolute;
+  left: 10px;
+  bottom: 550px;
+}
+
+#three{
+  position: absolute;
+  top: 330px;
+  left: 160px;
 }
